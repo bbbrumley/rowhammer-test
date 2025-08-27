@@ -36,7 +36,7 @@ uint64_t get_physical_frame_num(uintptr_t virtual_addr) {
   int rc = close(fd);
   assert(rc == 0); 
 
-  uint64_t frame_num = value & ((1ULL << 54) - 1); 
+  uint64_t frame_num = value & ((1ULL << 55) - 1); 
   return frame_num;
 }
 

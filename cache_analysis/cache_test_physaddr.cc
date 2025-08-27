@@ -48,7 +48,7 @@ bool g_randomise;
 
 // Extract the physical page number from a Linux /proc/PID/pagemap entry.
 uint64_t frame_number_from_pagemap(uint64_t value) {
-  return value & ((1ULL << 54) - 1);
+  return value & ((1ULL << 55) - 1);
 }
 
 void init_pagemap() {

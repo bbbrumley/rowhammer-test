@@ -71,7 +71,7 @@ uint64_t GetPageFrameNumber(int pagemap, uint8_t* virtual_address) {
   int got = pread(pagemap, &value, 8,
                   (reinterpret_cast<uintptr_t>(virtual_address) / 0x1000) * 8);
   assert(got == 8);
-  uint64_t page_frame_number = value & ((1ULL << 54)-1);
+  uint64_t page_frame_number = value & ((1ULL << 55)-1);
   return page_frame_number;
 }
 
